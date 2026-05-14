@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -46,13 +49,13 @@ Ninth level"
   RESERVED       LOGO             (  47, 666)   145x  22px (in slide master, do not fill)
   -->
   <section class="slide-layout" data-layout="content_&amp;_image_3_navy" data-bg="dark">
-  <div data-placeholder="PICTURE" data-idx="24" style="position:absolute;left:0px;top:0px;width:640px;height:720px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="24" data-placeholder-bg="dark" style="position:absolute;left:0px;top:0px;width:640px;height:720px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert image</span>
   </div>
-  <div data-placeholder="BODY" data-idx="15" style="position:absolute;left:712px;top:45px;width:522px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="15" data-placeholder-bg="dark" style="position:absolute;left:712px;top:45px;width:522px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="17" style="position:absolute;left:712px;top:167px;width:522px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:5.7pt;font-size:16.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="17" data-placeholder-bg="dark" style="position:absolute;left:712px;top:167px;width:522px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:5.7pt;font-size:16.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level
@@ -63,7 +66,7 @@ Seventh level
 Eight level
 Ninth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="14" style="position:absolute;left:45px;top:662px;width:147px;height:22px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="14" data-placeholder-bg="dark" style="position:absolute;left:45px;top:662px;width:147px;height:22px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">
     <!-- BODY content -->
   </div>
   <div data-reserved="FOOTER" style="position:absolute;left:649px;top:653px;width:534px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif;justify-content:flex-end;text-align:right"><span style="font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">© Havas 2024</span></div>

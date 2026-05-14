@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -55,16 +58,16 @@ Ninth level"
   RESERVED       LOGO             (  47, 666)   145x  22px (in slide master, do not fill)
   -->
   <section class="slide-layout" data-layout="content_two_paragraphs_&amp;_subtitles_white" data-bg="light">
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:1188px;height:108px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:1188px;height:108px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="1" style="position:absolute;left:45px;top:167px;width:583px;height:34px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-start;font-size:16.0pt;color:#008596;font-family:'Baikal Normal Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="1" data-placeholder-bg="light" style="position:absolute;left:45px;top:167px;width:583px;height:34px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-start;font-size:16.0pt;color:#008596;font-family:'Baikal Normal Medium',sans-serif">
     <span style="font-size:16.0pt;color:#008596;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="3" style="position:absolute;left:649px;top:167px;width:585px;height:34px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:16.0pt;color:#008596;font-family:'Baikal Normal Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="3" data-placeholder-bg="light" style="position:absolute;left:649px;top:167px;width:585px;height:34px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:16.0pt;color:#008596;font-family:'Baikal Normal Medium',sans-serif">
     <span style="font-size:16.0pt;color:#008596;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="17" style="position:absolute;left:45px;top:232px;width:583px;height:405px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="17" data-placeholder-bg="light" style="position:absolute;left:45px;top:232px;width:583px;height:405px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level
@@ -75,7 +78,7 @@ Seventh level
 Eight level
 Ninth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="18" style="position:absolute;left:649px;top:232px;width:585px;height:405px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="18" data-placeholder-bg="light" style="position:absolute;left:649px;top:232px;width:585px;height:405px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level

@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -45,13 +48,13 @@ Ninth level"
   RESERVED       LOGO             (  47, 666)   145x  22px (in slide master, do not fill)
   -->
   <section class="slide-layout" data-layout="content_&amp;_image_2_pink" data-bg="light">
-  <div data-placeholder="PICTURE" data-idx="26" style="position:absolute;left:851px;top:0px;width:429px;height:720px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="26" data-placeholder-bg="light" style="position:absolute;left:851px;top:0px;width:429px;height:720px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert Image</span>
   </div>
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:786px;height:122px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:24.0pt;color:#630000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:786px;height:122px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:24.0pt;color:#630000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#630000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="17" style="position:absolute;left:45px;top:167px;width:786px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="17" data-placeholder-bg="light" style="position:absolute;left:45px;top:167px;width:786px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level

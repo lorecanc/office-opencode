@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -59,10 +62,10 @@ Ninth level"
   -->
   <section class="slide-layout" data-layout="key_figures_3_navy" data-bg="light">
   <svg data-immutable data-shape="auto_shape/rectangle (1)" style="position:absolute;left:648px;top:0px;width:632px;height:720px;overflow:hidden;display:block;" viewBox="0 0 632 720"><g fill="#001B31" stroke="none"><rect x="0" y="0" width="632" height="720"/></g></svg>
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:583px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:583px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="14" style="position:absolute;left:45px;top:167px;width:583px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="14" data-placeholder-bg="light" style="position:absolute;left:45px;top:167px;width:583px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">Click to edit copy
 Second level
 Third level
@@ -73,40 +76,40 @@ Seventh level
 Eight level
 Ninth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="29" style="position:absolute;left:712px;top:161px;width:265px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="29" data-placeholder-bg="dark" style="position:absolute;left:712px;top:161px;width:265px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">XXX</span>
   </div>
-  <div data-placeholder="BODY" data-idx="28" style="position:absolute;left:712px;top:255px;width:265px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="28" data-placeholder-bg="dark" style="position:absolute;left:712px;top:255px;width:265px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="30" style="position:absolute;left:1010px;top:161px;width:224px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="30" data-placeholder-bg="dark" style="position:absolute;left:1010px;top:161px;width:224px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">XXX</span>
   </div>
-  <div data-placeholder="BODY" data-idx="31" style="position:absolute;left:1010px;top:255px;width:224px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="31" data-placeholder-bg="dark" style="position:absolute;left:1010px;top:255px;width:224px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="32" style="position:absolute;left:712px;top:333px;width:265px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="32" data-placeholder-bg="dark" style="position:absolute;left:712px;top:333px;width:265px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">XXX</span>
   </div>
-  <div data-placeholder="BODY" data-idx="33" style="position:absolute;left:712px;top:427px;width:265px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="33" data-placeholder-bg="dark" style="position:absolute;left:712px;top:427px;width:265px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="34" style="position:absolute;left:1010px;top:333px;width:224px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="34" data-placeholder-bg="dark" style="position:absolute;left:1010px;top:333px;width:224px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">XXX</span>
   </div>
-  <div data-placeholder="BODY" data-idx="35" style="position:absolute;left:1010px;top:427px;width:224px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="35" data-placeholder-bg="dark" style="position:absolute;left:1010px;top:427px;width:224px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="36" style="position:absolute;left:712px;top:505px;width:265px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="36" data-placeholder-bg="dark" style="position:absolute;left:712px;top:505px;width:265px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">XXX</span>
   </div>
-  <div data-placeholder="BODY" data-idx="37" style="position:absolute;left:712px;top:599px;width:265px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="37" data-placeholder-bg="dark" style="position:absolute;left:712px;top:599px;width:265px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="38" style="position:absolute;left:1010px;top:505px;width:224px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="38" data-placeholder-bg="dark" style="position:absolute;left:1010px;top:505px;width:224px;height:91px;overflow:hidden;box-sizing:border-box;font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:64.0pt;color:#FF9696;font-family:'Baikal Exp Medium',sans-serif">XXX</span>
   </div>
-  <div data-placeholder="BODY" data-idx="39" style="position:absolute;left:1010px;top:599px;width:224px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="39" data-placeholder-bg="dark" style="position:absolute;left:1010px;top:599px;width:224px;height:26px;overflow:hidden;box-sizing:border-box;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
   <div data-reserved="FOOTER" style="position:absolute;left:649px;top:653px;width:534px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif;justify-content:flex-end;text-align:right"><span style="font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">© Havas 2024</span></div>

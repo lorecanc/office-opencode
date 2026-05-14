@@ -223,6 +223,48 @@ def bg_hex_to_category(hex_str: str | None) -> str:
     return "dark" if _relative_luminance(r, g, b) < 0.183 else "light"
 
 
+def _rects_overlap(
+    ax: float, ay: float, aw: float, ah: float,
+    bx: float, by: float, bw: float, bh: float,
+) -> bool:
+    """Return ``True`` when two axis-aligned rectangles intersect."""
+    return ax < bx + bw and ax + aw > bx and ay < by + bh and ay + ah > by
+
+
+def _effective_bg_at(
+    x: float, y: float, w: float, h: float,
+    slide_bg_category: str,
+    immutable_shapes: list[dict[str, Any]],
+) -> str:
+    """Determine whether the effective background behind a given rectangle is
+    ``"light"`` or ``"dark"``, checking overlapping immutable shapes with
+    solid fills in z-order (last overlapping shape wins).
+
+    Falls back to *slide_bg_category* when no overlapping solid-fill shape is
+    found or when the category cannot be determined.
+    """
+    effective = slide_bg_category
+    for sh in immutable_shapes:
+        if not _rects_overlap(x, y, w, h, sh["x"], sh["y"], sh["w"], sh["h"]):
+            continue
+        fill_info = sh.get("fill")
+        if not fill_info:
+            continue
+        if isinstance(fill_info, dict):
+            if fill_info.get("type") != "solid":
+                continue
+            color = fill_info.get("color", "")
+        elif isinstance(fill_info, str):
+            color = fill_info
+        else:
+            continue
+        if color:
+            cat = bg_hex_to_category(color)
+            if cat != "unknown":
+                effective = cat
+    return effective
+
+
 # ---------------------------------------------------------------------------
 # Text-style helpers
 # ---------------------------------------------------------------------------
@@ -540,12 +582,22 @@ def _build_positioned_div(
 # Placeholder div builder
 # ---------------------------------------------------------------------------
 
-def build_placeholder_divs(placeholders: list[dict[str, Any]]) -> list[str]:
+def build_placeholder_divs(
+    placeholders: list[dict[str, Any]],
+    *,
+    immutable_shapes: list[dict[str, Any]] | None = None,
+    slide_bg_category: str = "unknown",
+) -> list[str]:
     """Build placeholder ``<div>`` elements with text-style-driven inline CSS.
 
     When a placeholder has ``text_style``, the div gets font-size, colour,
     alignment, and vertical-anchor styling that mirrors the template.
     Default text is rendered inside styled ``<span>`` elements.
+
+    When ``immutable_shapes`` is provided, each placeholder gets a
+    ``data-placeholder-bg`` attribute (``"light"`` / ``"dark"``) computed
+    from the effective background behind it — overlapping solid-fill
+    immutable shapes are used to detect split/patterned layouts.
     """
     result: list[str] = []
     for ph in placeholders:
@@ -565,9 +617,15 @@ def build_placeholder_divs(placeholders: list[dict[str, Any]]) -> list[str]:
             # but escape defensively in case upstream data is unexpected.
             inner = f"\n    <!-- {html.escape(label)} content -->\n  "
 
+        eff_bg = (
+            _effective_bg_at(x, y, w, h, slide_bg_category, immutable_shapes)
+            if immutable_shapes
+            else slide_bg_category
+        )
         tag_attrs = (
             f'data-placeholder="{html.escape(label, quote=True)}" '
-            f'data-idx="{html.escape(str(idx), quote=True)}"'
+            f'data-idx="{html.escape(str(idx), quote=True)}" '
+            f'data-placeholder-bg="{html.escape(eff_bg, quote=True)}"'
         )
         result.append(_build_positioned_div(tag_attrs, x, y, w, h, ph.get("text_style"), inner_content=inner))
     return result
@@ -577,10 +635,19 @@ def build_placeholder_divs(placeholders: list[dict[str, Any]]) -> list[str]:
 # Reserved-area div builder
 # ---------------------------------------------------------------------------
 
-def build_reserved_divs(reserved_areas: list[dict[str, Any]]) -> list[str]:
+def build_reserved_divs(
+    reserved_areas: list[dict[str, Any]],
+    *,
+    layout_logo_src: str = "",
+) -> list[str]:
     """Build ``<div>`` elements for slide-master-inherited reserved areas.
 
     FOOTER and SLIDE_NUMBER divs carry text-style CSS from the master.
+
+    When *layout_logo_src* is provided and the reserved area is of type
+    LOGO, the layout-level logo image replaces the slide-master one.  This
+    preserves the correct logo variant (light/dark) that was authored on
+    the layout rather than always falling back to the master logo.
     """
     result: list[str] = []
     for ra in reserved_areas:
@@ -588,7 +655,7 @@ def build_reserved_divs(reserved_areas: list[dict[str, Any]]) -> list[str]:
         x, y, w, h = _unpack_geom(ra, source=f"reserved {ptype}")
 
         tag_attrs = f'data-reserved="{html.escape(ptype, quote=True)}"'
-        logo_src = ra.get("logo_src", "")
+        logo_src = layout_logo_src if ptype == "LOGO" and layout_logo_src else ra.get("logo_src", "")
 
         if logo_src:
             safe_src = _safe_img_src(logo_src)
@@ -879,7 +946,10 @@ def _build_slide_bg_style(bg_hex: str | None, category: str) -> str:
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }}
-      .slide-layout[data-bg="dark"] [data-placeholder] {{
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {{
+        outline-color:rgba(255,255,255,0.2);
+      }}
+      [data-placeholder-bg="dark"] {{
         outline-color:rgba(255,255,255,0.2);
       }}
     </style>"""
@@ -909,14 +979,48 @@ def generate_skeleton_html(
     bg_category = bg_hex_to_category(bg_color) if bg_color else "unknown"
     bg_style = _build_slide_bg_style(bg_color, bg_category)
 
+    # ── Deduplicate: remove layout-level logo pictures that overlap the
+    # master's reserved LOGO area (otherwise the same logo renders twice).
+    # Before removing them, extract the layout-level logo source so the
+    # LOGO reserved area can use the correct variant (light/dark) that was
+    # authored for this layout, instead of always falling back to the
+    # master logo.
+    _shapes = list(immutable_shapes or [])
+    layout_logo_src = ""
+    if _shapes and reserved_areas:
+        logo_ra = next((ra for ra in reserved_areas if ra["type"] == "LOGO"), None)
+        if logo_ra:
+            lx, ly, lw, lh = logo_ra["x"], logo_ra["y"], logo_ra["w"], logo_ra["h"]
+            # Capture the first layout-level logo picture that overlaps the
+            # master LOGO area (the template author put it there for a reason).
+            for sh in _shapes:
+                if (
+                    sh.get("shape_type") == "picture"
+                    and sh.get("image_src")
+                    and _rects_overlap(sh["x"], sh["y"], sh["w"], sh["h"], lx, ly, lw, lh)
+                ):
+                    layout_logo_src = sh["image_src"]
+                    break
+            _shapes = [
+                sh for sh in _shapes
+                if not (
+                    sh.get("shape_type") == "picture"
+                    and _rects_overlap(sh["x"], sh["y"], sh["w"], sh["h"], lx, ly, lw, lh)
+                )
+            ]
+
     contract_tag = build_contract_tag(
         layout_name, category, placeholders,
         reserved_areas=reserved_areas,
-        immutable_shapes=immutable_shapes,
+        immutable_shapes=_shapes,
     )
-    ph_divs = build_placeholder_divs(placeholders)
-    reserved_divs = build_reserved_divs(reserved_areas or [])
-    immutable_divs = build_immutable_divs(immutable_shapes or [])
+    ph_divs = build_placeholder_divs(
+        placeholders,
+        immutable_shapes=_shapes,
+        slide_bg_category=bg_category,
+    )
+    reserved_divs = build_reserved_divs(reserved_areas or [], layout_logo_src=layout_logo_src)
+    immutable_divs = build_immutable_divs(_shapes)
 
     all_divs = "\n".join(immutable_divs + ph_divs + reserved_divs)
 

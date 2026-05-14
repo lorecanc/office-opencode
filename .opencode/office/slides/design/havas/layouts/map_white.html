@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -93,70 +96,70 @@ Fifth level"
   <svg data-immutable data-shape="freeform" style="position:absolute;left:92px;top:204px;width:12px;height:17px;overflow:hidden;display:block;" viewBox="0 0 317031 439133"><path d="M 0 161769 L 0 161150 C 0 62291 69728 0 144416 0 C 194928 0 234906 20450 253810 51753 L 253810 8674 L 317031 8674 L 317031 279536 C 317031 404114 247303 439134 156811 439134 C 74067 439134 26649 403496 15496 336866 L 79024 336866 C 86150 369406 105985 389241 158982 389241 C 213214 389241 253810 370955 253810 288522 L 253810 265278 C 234906 296266 194928 316723 144416 316723 C 69728 316723 0 260939 0 161769 Z M 255670 161769 L 255670 161150 C 255670 93279 213836 52683 161147 52683 C 108775 52683 66938 93279 66938 161150 L 66938 161769 C 66938 229640 108775 264348 161147 264348 C 213836 264348 255670 229640 255670 161769 Z" fill="#000000" stroke="none" stroke-width="0.3"/></svg>
   <svg data-immutable data-shape="freeform" style="position:absolute;left:106px;top:204px;width:12px;height:13px;overflow:hidden;display:block;" viewBox="0 0 321571 340585"><path d="M 0 169206 L 0 168590 C 0 67249 69416 0 162080 0 C 265271 0 325415 79336 321380 188421 L 321380 188733 L 67249 188733 C 73137 248852 109397 288522 165807 288522 C 213846 288522 239867 270547 252278 239559 L 316730 239559 C 299361 298437 247936 340586 163926 340586 C 60431 340586 0 266827 0 169206 Z M 254432 137599 L 254432 137287 C 251321 87083 216924 50204 161772 50204 C 111876 50204 76545 78406 68179 137599 L 254432 137599 Z" fill="#000000" stroke="none" stroke-width="0.3"/></svg>
   <svg data-immutable data-shape="auto_shape/oval (9)" style="position:absolute;left:851px;top:128px;width:13px;height:13px;overflow:hidden;display:block;" viewBox="0 0 13 13"><g fill="#000000" stroke="none"><ellipse cx="6" cy="6" rx="6" ry="6"/></g></svg>
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:786px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:786px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="25" style="position:absolute;left:851px;top:128px;width:13px;height:13px;overflow:hidden;box-sizing:border-box;font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="25" data-placeholder-bg="dark" style="position:absolute;left:851px;top:128px;width:13px;height:13px;overflow:hidden;box-sizing:border-box;font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">Click to edit Master text styles
 Second level
 Third level
 Fourth level
 Fifth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="26" style="position:absolute;left:851px;top:153px;width:13px;height:13px;overflow:hidden;box-sizing:border-box;font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="26" data-placeholder-bg="light" style="position:absolute;left:851px;top:153px;width:13px;height:13px;overflow:hidden;box-sizing:border-box;font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">Click to edit Master text styles
 Second level
 Third level
 Fourth level
 Fifth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="27" style="position:absolute;left:851px;top:104px;width:13px;height:13px;overflow:hidden;box-sizing:border-box;font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="27" data-placeholder-bg="light" style="position:absolute;left:851px;top:104px;width:13px;height:13px;overflow:hidden;box-sizing:border-box;font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:1.0pt;color:#E60000;font-family:'Baikal Normal Regular',sans-serif">Click to edit Master text styles
 Second level
 Third level
 Fourth level
 Fifth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="28" style="position:absolute;left:872px;top:101px;width:281px;height:17px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="28" data-placeholder-bg="light" style="position:absolute;left:872px;top:101px;width:281px;height:17px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="29" style="position:absolute;left:872px;top:126px;width:281px;height:17px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="29" data-placeholder-bg="light" style="position:absolute;left:872px;top:126px;width:281px;height:17px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="30" style="position:absolute;left:872px;top:151px;width:281px;height:17px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="30" data-placeholder-bg="light" style="position:absolute;left:872px;top:151px;width:281px;height:17px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:10.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy</span>
   </div>
-  <div data-placeholder="BODY" data-idx="13" style="position:absolute;left:191px;top:313px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="13" data-placeholder-bg="dark" style="position:absolute;left:191px;top:313px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="14" style="position:absolute;left:307px;top:436px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="14" data-placeholder-bg="light" style="position:absolute;left:307px;top:436px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="15" style="position:absolute;left:352px;top:588px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="15" data-placeholder-bg="light" style="position:absolute;left:352px;top:588px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="16" style="position:absolute;left:308px;top:208px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="16" data-placeholder-bg="light" style="position:absolute;left:308px;top:208px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="17" style="position:absolute;left:522px;top:333px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="17" data-placeholder-bg="light" style="position:absolute;left:522px;top:333px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="19" style="position:absolute;left:1109px;top:255px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="19" data-placeholder-bg="light" style="position:absolute;left:1109px;top:255px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="20" style="position:absolute;left:605px;top:572px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="20" data-placeholder-bg="light" style="position:absolute;left:605px;top:572px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="21" style="position:absolute;left:860px;top:607px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="21" data-placeholder-bg="light" style="position:absolute;left:860px;top:607px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="22" style="position:absolute;left:1066px;top:356px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="22" data-placeholder-bg="light" style="position:absolute;left:1066px;top:356px;width:110px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="31" style="position:absolute;left:808px;top:207px;width:119px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="31" data-placeholder-bg="light" style="position:absolute;left:808px;top:207px;width:119px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
-  <div data-placeholder="BODY" data-idx="32" style="position:absolute;left:953px;top:507px;width:113px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="BODY" data-idx="32" data-placeholder-bg="light" style="position:absolute;left:953px;top:507px;width:113px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:11.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">CLICK TO EDIT SUBTITLE</span>
   </div>
   <div data-reserved="FOOTER" style="position:absolute;left:649px;top:653px;width:534px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif;justify-content:flex-end;text-align:right"><span style="font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">© Havas 2024</span></div>

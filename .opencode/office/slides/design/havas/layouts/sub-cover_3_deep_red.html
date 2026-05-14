@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -38,16 +41,16 @@
   RESERVED       LOGO             (  47, 666)   145x  22px (in slide master, do not fill)
   -->
   <section class="slide-layout" data-layout="sub-cover_3_deep_red" data-bg="dark">
-  <div data-placeholder="PICTURE" data-idx="10" style="position:absolute;left:0px;top:0px;width:1280px;height:720px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="10" data-placeholder-bg="dark" style="position:absolute;left:0px;top:0px;width:1280px;height:720px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert Image</span>
   </div>
-  <div data-placeholder="BODY" data-idx="1" style="position:absolute;left:45px;top:86px;width:253px;height:90px;overflow:hidden;box-sizing:border-box;font-size:92.0pt;color:#FFFFFF;font-family:'Baikal Exp Medium',sans-serif;text-align:center">
+  <div data-placeholder="BODY" data-idx="1" data-placeholder-bg="dark" style="position:absolute;left:45px;top:86px;width:253px;height:90px;overflow:hidden;box-sizing:border-box;font-size:92.0pt;color:#FFFFFF;font-family:'Baikal Exp Medium',sans-serif;text-align:center">
     <span style="font-size:92.0pt;color:#FFFFFF;font-family:'Baikal Exp Medium',sans-serif">01</span>
   </div>
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:372px;width:1189px;height:107px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:60.0pt;color:#FFFFFF;font-family:'Baikal Exp Medium',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="dark" style="position:absolute;left:45px;top:372px;width:1189px;height:107px;overflow:hidden;box-sizing:border-box;display:flex;align-items:flex-end;font-size:60.0pt;color:#FFFFFF;font-family:'Baikal Exp Medium',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:60.0pt;color:#FFFFFF;font-family:'Baikal Exp Medium',sans-serif">Click to edit title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="14" style="position:absolute;left:45px;top:662px;width:147px;height:22px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">
+  <div data-placeholder="BODY" data-idx="14" data-placeholder-bg="dark" style="position:absolute;left:45px;top:662px;width:147px;height:22px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">
     <!-- BODY content -->
   </div>
   <div data-reserved="FOOTER" style="position:absolute;left:649px;top:653px;width:534px;height:38px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif;justify-content:flex-end;text-align:right"><span style="font-size:9.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">© Havas 2024</span></div>

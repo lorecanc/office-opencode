@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -48,13 +51,13 @@ Ninth level"
   -->
   <section class="slide-layout" data-layout="table_2_deep_red" data-bg="light">
   <svg data-immutable data-shape="auto_shape/rectangle (1)" style="position:absolute;left:640px;top:0px;width:640px;height:720px;overflow:hidden;display:block;" viewBox="0 0 640 720"><g fill="#280000" stroke="none"><rect x="0" y="0" width="640" height="720"/></g></svg>
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:583px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:583px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="TABLE" data-idx="15" style="position:absolute;left:712px;top:167px;width:522px;height:453px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="TABLE" data-idx="15" data-placeholder-bg="dark" style="position:absolute;left:712px;top:167px;width:522px;height:453px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert Table</span>
   </div>
-  <div data-placeholder="BODY" data-idx="17" style="position:absolute;left:45px;top:167px;width:583px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="17" data-placeholder-bg="light" style="position:absolute;left:45px;top:167px;width:583px;height:470px;overflow:hidden;box-sizing:border-box;padding-right:56.7pt;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level

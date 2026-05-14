@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -47,34 +50,34 @@ Job title, Havas London"
   RESERVED       LOGO             (  47, 666)   145x  22px (in slide master, do not fill)
   -->
   <section class="slide-layout" data-layout="team_2_white" data-bg="light">
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:1189px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:1189px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#E60000;font-family:'Baikal Exp Medium',sans-serif">Your Team Today</span>
   </div>
-  <div data-placeholder="PICTURE" data-idx="12" style="position:absolute;left:45px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="12" data-placeholder-bg="light" style="position:absolute;left:45px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert image</span>
   </div>
-  <div data-placeholder="PICTURE" data-idx="13" style="position:absolute;left:337px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="13" data-placeholder-bg="light" style="position:absolute;left:337px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert image</span>
   </div>
-  <div data-placeholder="PICTURE" data-idx="14" style="position:absolute;left:630px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="14" data-placeholder-bg="light" style="position:absolute;left:630px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert image</span>
   </div>
-  <div data-placeholder="PICTURE" data-idx="15" style="position:absolute;left:922px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
+  <div data-placeholder="PICTURE" data-idx="15" data-placeholder-bg="light" style="position:absolute;left:922px;top:167px;width:234px;height:234px;overflow:hidden;box-sizing:border-box;display:flex;align-items:center;font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif;justify-content:center;text-align:center">
     <span style="font-size:12.0pt;color:#FFFFFF;font-family:'Baikal Normal Regular',sans-serif">Insert image</span>
   </div>
-  <div data-placeholder="BODY" data-idx="16" style="position:absolute;left:45px;top:433px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
+  <div data-placeholder="BODY" data-idx="16" data-placeholder-bg="light" style="position:absolute;left:45px;top:433px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">Name Surname
 Job title, Havas London</span>
   </div>
-  <div data-placeholder="BODY" data-idx="17" style="position:absolute;left:337px;top:433px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
+  <div data-placeholder="BODY" data-idx="17" data-placeholder-bg="light" style="position:absolute;left:337px;top:433px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">Name Surname
 Job title, Havas London</span>
   </div>
-  <div data-placeholder="BODY" data-idx="18" style="position:absolute;left:630px;top:432px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
+  <div data-placeholder="BODY" data-idx="18" data-placeholder-bg="light" style="position:absolute;left:630px;top:432px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">Name Surname
 Job title, Havas London</span>
   </div>
-  <div data-placeholder="BODY" data-idx="19" style="position:absolute;left:922px;top:433px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
+  <div data-placeholder="BODY" data-idx="19" data-placeholder-bg="light" style="position:absolute;left:922px;top:433px;width:234px;height:122px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif;text-align:center">
     <span style="font-size:16.0pt;color:#000000;font-family:'Baikal Normal Medium',sans-serif">Name Surname
 Job title, Havas London</span>
   </div>

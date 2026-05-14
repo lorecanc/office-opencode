@@ -16,7 +16,10 @@
         outline:1px dashed rgba(0,0,0,0.2);
         outline-offset:-1px;
       }
-      .slide-layout[data-bg="dark"] [data-placeholder] {
+      .slide-layout[data-bg="dark"] [data-placeholder]:not([data-placeholder-bg]) {
+        outline-color:rgba(255,255,255,0.2);
+      }
+      [data-placeholder-bg="dark"] {
         outline-color:rgba(255,255,255,0.2);
       }
     </style>
@@ -53,10 +56,10 @@ Ninth level"
   RESERVED       LOGO             (  47, 666)   145x  22px (in slide master, do not fill)
   -->
   <section class="slide-layout" data-layout="content_two_paragraphs_salmon" data-bg="light">
-  <div data-placeholder="TITLE" data-idx="0" style="position:absolute;left:45px;top:45px;width:1188px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#640000;font-family:'Baikal Exp Medium',sans-serif">
+  <div data-placeholder="TITLE" data-idx="0" data-placeholder-bg="light" style="position:absolute;left:45px;top:45px;width:1188px;height:122px;overflow:hidden;box-sizing:border-box;font-size:24.0pt;color:#640000;font-family:'Baikal Exp Medium',sans-serif">
     <span style="font-size:24.0pt;color:#640000;font-family:'Baikal Exp Medium',sans-serif">Click to Edit Title</span>
   </div>
-  <div data-placeholder="BODY" data-idx="18" style="position:absolute;left:649px;top:169px;width:585px;height:447px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="18" data-placeholder-bg="light" style="position:absolute;left:649px;top:169px;width:585px;height:447px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level
@@ -67,7 +70,7 @@ Seventh level
 Eight level
 Ninth level</span>
   </div>
-  <div data-placeholder="BODY" data-idx="19" style="position:absolute;left:45px;top:169px;width:585px;height:447px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">
+  <div data-placeholder="BODY" data-idx="19" data-placeholder-bg="light" style="position:absolute;left:45px;top:169px;width:585px;height:447px;overflow:hidden;box-sizing:border-box;font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">
     <span style="font-size:16.0pt;color:#280000;font-family:'Baikal Normal Regular',sans-serif">Click to edit copy
 Second level
 Third level
